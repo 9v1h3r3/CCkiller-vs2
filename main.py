@@ -7,8 +7,8 @@ import os
 
 app = Flask(__name__)
 
-BOT_TOKEN = os.environ.get('BOT_TOKEN', '8268191244:AAFVk-Y-T3wmCt25otqjZj_ol6vqgwknWLE')
-ADMIN_ID = int(os.environ.get('ADMIN_ID', '6751771375'))
+BOT_TOKEN = os.environ.get('BOT_TOKEN', '9014259981:AAGTySyMcYxCJnNPs_xU-ol-c2tSEJOxX8w')
+ADMIN_ID = int(os.environ.get('ADMIN_ID', '8358900095'))
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
