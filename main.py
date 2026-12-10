@@ -83,5 +83,5 @@ def index():
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5000))
     bot.remove_webhook()
-    bot.set_webhook(url="https://your-render-url.onrender.com/9014259981:AAGTySyMcYxCJnNPs_xU-ol-c2tSEJOxX8w")
+    bot.set_webhook(url="https://cckiller-vs2-1.onrender.com/9014259981:AAGTySyMcYxCJnNPs_xU-ol-c2tSEJOxX8w")
     app.run(host='0.0.0.0', port=port)
